@@ -1,6 +1,6 @@
 ---
 name: User Story
-about: First example User Story
+about: Template for creating User Stories
 title: ''
 labels: ''
 assignees: ''
